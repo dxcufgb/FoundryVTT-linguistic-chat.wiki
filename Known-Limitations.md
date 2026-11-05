@@ -1,4 +1,4 @@
-# Known PoC limitations
+# Known limitations
 
 - The original text is kept in the message content (needed so knowers see plain text), so a technically savvy player could read it from the message data. Not secure against cheating.
 - Inline rolls / enrichers are not processed in translated messages; `/commands` are never translated.
