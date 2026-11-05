@@ -21,7 +21,7 @@ Adds a **Speaking** dropdown above the chat box. Pick one of the languages your 
 
 - [How the Gibberish Is Made](How-the-Gibberish-Is-Made): sound styles and the local dictionary.
 - [Settings](Settings): the module's settings.
-- [Known Limitations](Known-Limitations): what this proof of concept does not do.
+- [Known Limitations](Known-Limitations): what the module does not do.
 
 ## For module authors
 
