@@ -18,7 +18,7 @@ Character languages are read from the system's own traits (dnd5e `traits.languag
 
 ## Sound styles
 
-Each language is mapped to a sound style; known ids have a fixed one, others get one assigned deterministically. See [How the Gibberish Is Made](How-the-Gibberish-Is-Made).
+Each language is mapped to a sound style; known ids have a fixed one, others get one assigned deterministically. The styles you can type in a definition: `elvish`, `dwarvish`, `giant`, `gnomish`, `goblin`, `halfling`, `orc`, `abyssal`, `celestial`, `deep`, `draconic`, `infernal`, `primordial`, `sylvan`, `undercommon`, `druidic`, `cant`, `sign`. Mark a language `universal` (or `u`, `true`, `*`) to make everyone know it, like Common. See [How the Gibberish Is Made](How-the-Gibberish-Is-Made).
 
 ## Changing the list
 
